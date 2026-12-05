@@ -11,7 +11,7 @@ Il primo diario ad essere a norma secondo le leggi italiane
 ![made in parco grifeo](https://github.com/user-attachments/assets/53db171f-cfc6-45d7-b46f-963e99723741)
 
 
-## Diario.Material
+# Diario.Material
  Un diario in avalonia con dialetto Material con sqlite integrato non crittato. Non usa il foglio di stile di google, ma usa il reactive ui di avalonia (si legge multithraded)
  
  Il database è interno ed è il file 
@@ -22,8 +22,11 @@ Il primo diario ad essere a norma secondo le leggi italiane
  
  La differenza tra un database relazionale ed un database ad oggetti è che mysql consente di stabilire relazioni tra le entità (con  l'id), mentre un database ad oggetti conserva solo l'oggetto.
 
+# Come ottenere l'app sempre aggiornata tra una ricompilazione e l'altra
+https://www.youtube.com/watch?v=-h6lYc9GolA
 
-## Come installare
+
+# Come installare
 
 ## Per unix
 
@@ -44,7 +47,7 @@ Il primo diario ad essere a norma secondo le leggi italiane
     
 installare il windows desktopruntime 10
 
-### Unix
+## Unix
 
 https://learn.microsoft.com/it-it/linux/packages
 
